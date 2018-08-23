@@ -29,7 +29,7 @@ P(X=x_i)=p_i
 ### 决策树的剪枝
 &emsp;&emsp;训练数据产生的决策树分类很准确，但对未知的测试数据的分类却没有那么准确，即出现过拟合现象，解决办法是对生成的决策树进行简化处理----剪枝，剪枝的过程是极小化整体的损失函数或者代价函数来实现 。  
 
-##CART算法(classification and regression tree, CART)
+## CART算法(classification and regression tree, CART)
 &emsp;&emsp;CART是在给定输入随机变量X的条件下输出随机变量Y的条件概率分布。CART由两部分组成：1）决策树的生成，基于训练数据集生成决策树，生成的决策树要尽量大。2）决策树的剪枝，用验证数据集对已生成的树进行剪枝并选择最优子树。
 
 
