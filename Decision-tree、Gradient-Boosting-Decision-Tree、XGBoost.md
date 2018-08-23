@@ -1,3 +1,7 @@
 # Decision
 ## The define of Decision Tree
-&emsp;
+&emsp;&emsp;决策树是一种描述对实例进行分类的树形结构。决策树由node和directed edge组成，节点的种类有internal node 和 leaf node.内部节点表示一个特征或者属性，leaf node表示一个类。 决策树学习算法包含特征学习、决策树的生成、决策树的剪枝。常用的方法有ID3、C4.5、CART.   
+### 特征选择问题
+&emsp;&emsp;选择出对数据具有分类能力的特征，进而提高决策树学习的效率。特征选择的准则是信息增益或信息增益比。
+#### 信息增益
+&emsp;&emsp;
